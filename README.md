@@ -165,7 +165,7 @@ It describes workflows for:
 
 ---
 
-## Citation
+<!-- ## Citation
 
 If you use this repository in your research, please cite:
 
@@ -173,7 +173,7 @@ If you use this repository in your research, please cite:
 Author Name (Year). "Hybrid Reinforcement Learning and MINLP Framework for Last-Mile Delivery Optimization." Hamad Bin Khalifa University, Doha, Qatar.
 ```
 
----
+--- -->
 
 ## License
 
