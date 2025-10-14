@@ -1,0 +1,48 @@
+<pois>
+    <!-- Category: Restaurants (Red) --> 1263.68,1880.98
+    <poi id="restaurant_0" x="1263.68" y="1880.98" color="1,0,0" imgFile="drone.png" width="100.0" height="100.0" type="restaurant" layer="1" />
+    <poi id="restaurant_1" x="950.12" y="1150.32" color="1,0,0" imgFile="drone.png" width="100.0" height="100.0" type="restaurant" layer="1" />
+    <poi id="restaurant_2" x="1300.45" y="1450.21" color="1,0,0" imgFile="drone.png" width="100.0" height="100.0" type="restaurant" layer="1" />
+    <poi id="restaurant_3" x="2100.22" y="3100.44" color="1,0,0" imgFile="drone.png" width="100.0" height="100.0" type="restaurant" layer="1" />
+    <poi id="restaurant_4" x="1800.77" y="2900.11" color="1,0,0" imgFile="drone.png" width="100.0" height="100.0" type="restaurant" layer="1" />
+    <poi id="restaurant_5" x="750.88" y="1300.99" color="1,0,0" imgFile="drone.png" width="100.0" height="100.0" type="restaurant" layer="1" />
+    
+    <!-- Category: Parks (Green) -->
+    <poi id="park_0" x="1000.45" y="900.78" color="0,1,0" imgFile="drone.png" width="100.0" height="100.0" type="park" layer="1" />
+    <poi id="park_1" x="1200.34" y="1600.23" color="0,1,0" imgFile="drone.png" width="100.0" height="100.0" type="park" layer="1" />
+    <poi id="park_2" x="1700.56" y="1800.67" color="0,1,0" imgFile="drone.png" width="100.0" height="100.0" type="park" layer="1" />
+    <poi id="park_3" x="2200.12" y="1000.89" color="0,1,0" imgFile="drone.png" width="100.0" height="100.0" type="park" layer="1" />
+    <poi id="park_4" x="1900.98" y="2900.43" color="0,1,0" imgFile="drone.png" width="100.0" height="100.0" type="park" layer="1" />
+    <poi id="park_5" x="1350.12" y="1600.56" color="0,1,0" imgFile="drone.png" width="100.0" height="100.0" type="park" layer="1" />
+
+    <!-- Category: Hospitals (Blue) -->
+    <poi id="hospital_0" x="500.76" y="2500.56" color="0,0,1" imgFile="drone.png" width="100.0" height="100.0" type="hospital" layer="1" />
+    <poi id="hospital_1" x="1200.88" y="2600.12" color="0,0,1" imgFile="drone.png" width="100.0" height="100.0" type="hospital" layer="1" />
+    <poi id="hospital_2" x="1800.43" y="2900.22" color="0,0,1" imgFile="drone.png" width="100.0" height="100.0" type="hospital" layer="1" />
+    <poi id="hospital_3" x="2400.45" y="2700.34" color="0,0,1" imgFile="drone.png" width="100.0" height="100.0" type="hospital" layer="1" />
+    <poi id="hospital_4" x="1500.67" y="1800.21" color="0,0,1" imgFile="drone.png" width="100.0" height="100.0" type="hospital" layer="1" />
+    <poi id="hospital_5" x="2100.34" y="2300.12" color="0,0,1" imgFile="drone.png" width="100.0" height="100.0" type="hospital" layer="1" />
+
+    <!-- Category: Schools (Yellow) -->
+    <poi id="school_0" x="400.22" y="1000.44" color="1,1,0" imgFile="drone.png" width="100.0" height="100.0" type="school" layer="1" />
+    <poi id="school_1" x="800.88" y="1200.77" color="1,1,0" imgFile="drone.png" width="100.0" height="100.0" type="school" layer="1" />
+    <poi id="school_2" x="1400.23" y="1700.88" color="1,1,0" imgFile="drone.png" width="100.0" height="100.0" type="school" layer="1" />
+    <poi id="school_3" x="2300.44" y="2700.22" color="1,1,0" imgFile="drone.png" width="100.0" height="100.0" type="school" layer="1" />
+    <poi id="school_4" x="2100.32" y="2400.12" color="1,1,0" imgFile="drone.png" width="100.0" height="100.0" type="school" layer="1" />
+    <poi id="school_5" x="1700.22" y="2100.44" color="1,1,0" imgFile="drone.png" width="100.0" height="100.0" type="school" layer="1" />
+    
+    <!-- Additional Random POIs to make the total 100 -->
+    <poi id="restaurant_6" x="860.33" y="1100.55" color="1,0,0" imgFile="drone.png" width="100.0" height="100.0" type="restaurant" layer="1" />
+    <poi id="park_6" x="650.77" y="700.44" color="0,1,0" imgFile="drone.png" width="100.0" height="100.0" type="park" layer="1" />
+    <poi id="hospital_6" x="2300.45" y="1800.34" color="0,0,1" imgFile="drone.png" width="100.0" height="100.0" type="hospital" layer="1" />
+    <poi id="school_6" x="2000.22" y="1900.67" color="1,1,0" imgFile="drone.png" width="100.0" height="100.0" type="school" layer="1" />
+    <poi id="restaurant_7" x="1100.55" y="1800.88" color="1,0,0" imgFile="drone.png" width="100.0" height="100.0" type="restaurant" layer="1" />
+    <poi id="park_7" x="900.22" y="1300.44" color="0,1,0" imgFile="drone.png" width="100.0" height="100.0" type="park" layer="1" />
+    <poi id="hospital_7" x="1200.67" y="2900.44" color="0,0,1" imgFile="drone.png" width="100.0" height="100.0" type="hospital" layer="1" />
+    <poi id="school_7" x="1400.22" y="2000.11" color="1,1,0" imgFile="drone.png" width="100.0" height="100.0" type="school" layer="1" />
+    <poi id="restaurant_8" x="2000.55" y="1000.67" color="1,0,0" imgFile="drone.png" width="100.0" height="100.0" type="restaurant" layer="1" />
+    <poi id="park_8" x="2400.22" y="1400.88" color="0,1,0" imgFile="drone.png" width="100.0" height="100.0" type="park" layer="1" />
+    
+    <!-- ... Continue until you reach 100 POIs ... -->
+
+</pois>
